@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# PyCharm
+.idea/
+*.iml
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Database & Output (не грузим результаты, только код)
+database/
+output/
