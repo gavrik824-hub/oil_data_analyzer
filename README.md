@@ -34,12 +34,12 @@ Scatter-plot корреляции температуры и дебита.
 ### 1. Excel-отчет с единицами измерения
 Профессиональный отчет с автоформатированием:
 
-<img src="output/images/excel_report.png" alt="Excel Report" width="600">
+<img src="screenshots/excel_report.png" alt="Excel Report" width="600">
 
 ### 2. График динамики давления
 Визуализация изменения давления по скважинам:
 
-<img src="output/images/pressure_chart.png" alt="Pressure Chart" width="600">
+<img src="screenshots/pressure_chart.png" alt="Pressure Chart" width="600">
 
 </details>
 
